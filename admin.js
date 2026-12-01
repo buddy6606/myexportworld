@@ -2196,9 +2196,13 @@ document.addEventListener('DOMContentLoaded', () => {
       try {
         if (image === 'custom' && prodImageCustom) {
           image = prodImageCustom.value.trim();
-        } else if (image === 'upload' && prodImageFile && prodImageFile.files.length > 0) {
-          showToast("Processing product image...", "info");
-          image = await compressImage(prodImageFile.files[0]);
+        } else if (image === 'upload') {
+          if (prodImageFile && prodImageFile.files.length > 0) {
+            showToast("Processing product image...", "info");
+            image = await compressImage(prodImageFile.files[0]);
+          } else {
+            image = '';
+          }
         }
 
         if (!commodity || !category || !title || !hsCode || !image || !description) {
