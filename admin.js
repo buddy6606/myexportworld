@@ -602,7 +602,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const prodImageSelect = document.getElementById('prodImage');
   const prodImageCustom = document.getElementById('prodImageCustom');
   const prodImageFile = document.getElementById('prodImageFile');
-  const adminProductTableBody = document.getElementById('adminProductTabremoveleBody');
+  const adminProductTableBody = document.getElementById('adminProductTableBody');
 
   // Certificate Elements
   const adminCertForm = document.getElementById('adminCertForm');
