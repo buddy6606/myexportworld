@@ -5,12 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   
   <!-- Primary SEO Tags -->
-  <title>MY EXPORT WORLD: Indian Spices &amp; Agro Exporter</title>
-  <meta name="description" content="MY EXPORT WORLD is an Indian merchant exporter of spices, cumin, turmeric, psyllium, and fresh red onions. Direct global trade &amp; sourcing.">
+  <title>MY EXPORT WORLD | Global Indian Spices &amp; Agro Exporter</title>
+  <meta name="description" content="Global merchant exporter from India for bulk spices, turmeric, cumin, onions &amp; agro commodities. Direct farm sourcing, COA compliance &amp; ocean trade logistics.">
   <meta name="keywords" content="spices exporter india, agricultural commodities supplier, bulk spices exporter india, fresh red onion exporter, indian spices company, organic turmeric finger exporter, cumin seeds exporter, psyllium husk supplier, Yash Patel, Mansi Patel, Gujarat export company">
   <link rel="canonical" href="https://www.myexportworld.com/">
+
+  <!-- Preconnect & Async Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap"></noscript>
 
   <!-- JSON-LD Structured Data / Schema Markup -->
   <script type="application/ld+json">
@@ -70,7 +76,6 @@
         "name": "MY EXPORT WORLD",
         "image": "https://www.myexportworld.com/images/logo.png",
         "telephone": "+917600669179",
-        "email": "info@myexportworld.com",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "129/2, Sector 6B",
@@ -110,9 +115,10 @@
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 
   <!-- CSS Stylesheets -->
-  <link rel="stylesheet" href="style.min.css?v=20261203">
+  <link rel="preload" href="style.min.css?v=20261203-1" as="style">
+  <link rel="stylesheet" href="style.min.css?v=20261203-1">
   
-  <!-- FontAwesome Icons (Deferred non-blocking load) -->
+  <!-- FontAwesome Icons (Deferred non-blocking) -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 </head>
@@ -123,7 +129,7 @@
        ========================================================================== -->
   <header class="header" id="mainHeader">
     <div class="container">
-      <a href="/" class="logo-container">
+      <a href="/" class="logo-container" aria-label="MY EXPORT WORLD Home">
         <img src="images/logo.webp" alt="MY EXPORT WORLD Logo" title="MY EXPORT WORLD Logo" class="logo-img" width="45" height="45">
         <div class="logo-text">
           <span class="logo-title">MY EXPORT WORLD</span>
@@ -143,14 +149,14 @@
         </ul>
       </nav>
       
-      <div class="flex-center header-controls-row">
+      <div class="flex-center header-controls">
         
         <!-- Language Selector -->
         <div class="lang-selector" id="langSelector">
           <button class="lang-btn" id="langToggleBtn" aria-label="Select Language">
-            <i class="fa-solid fa-globe"></i>
+            <i class="fa-solid fa-globe" aria-hidden="true"></i>
             <span class="lang-btn-label" id="langBtnLabel">EN</span>
-            <i class="fa-solid fa-chevron-down lang-chevron"></i>
+            <i class="fa-solid fa-chevron-down lang-chevron" aria-hidden="true"></i>
           </button>
           <div class="lang-dropdown" id="langDropdown">
             <div class="lang-dropdown-header">Select Language</div>
@@ -199,17 +205,17 @@
                 <strong>MY EXPORT WORLD</strong> is an established Indian <strong>merchant exporter</strong> and <strong>multi-commodity global trading house</strong>. Connecting verified Indian manufacturing clusters and agricultural nodes with international markets, we deliver certified commodities, manufactured goods, and custom contract sourcing with direct traceability, competitive pricing, and seamless ocean freight logistics.
               </p>
               <div class="hero-actions">
-                <a href="/products" class="btn btn-primary btn-gold">
+                <a href="products.html" class="btn btn-primary btn-gold">
                   <span data-i18n="hero_btn_explore">Explore Export Sectors</span> <i class="fa-solid fa-arrow-up-right-from-square"></i>
                 </a>
-                <a href="/contact" class="btn btn-secondary btn-outline-white">
+                <a href="contact.html" class="btn btn-secondary btn-outline-white">
                   <span data-i18n="hero_btn_contact">Talk to Founders</span> <i class="fa-solid fa-arrow-trend-up"></i>
                 </a>
               </div>
             </div>
             
             <div class="hero-showcase">
-              <img src="images/logo.webp" alt="MY EXPORT WORLD Logo" width="420" height="420" fetchpriority="high">
+              <img src="images/logo.webp" alt="MY EXPORT WORLD Logo" width="400" height="400" fetchpriority="high">
             </div>
           </div>
         </div>
@@ -283,13 +289,13 @@
             <p class="section-desc">We operate specialized export divisions with active ready-to-ship supply chains alongside upcoming trade expansion lines from India to global destinations.</p>
           </div>
 
-          <div class="category-showcase-grid category-showcase-grid-spaced">
+          <div class="category-showcase-grid mt-2rem">
             
             <!-- Division 1: Spices, Seasonings & Herbs (Active) -->
             <div class="category-showcase-card active">
               <div class="cat-card-header">
                 <div class="cat-card-icon-wrapper flex-center cat-icon-red">
-                  <i class="fa-solid fa-pepper-hot"></i>
+                  <i class="fa-solid fa-pepper-hot" aria-hidden="true"></i>
                 </div>
                 <span class="cat-card-badge cat-badge-red">Active Ready-to-Ship Line</span>
               </div>
@@ -299,7 +305,7 @@
                   Direct farm-to-port supply of whole and ground spices (Turmeric, Cumin, Chilli, Cardamom, Black Pepper, Psyllium Husk, Cloves, Mustard, Coriander) with certified lab COA and phytosanitary compliance.
                 </p>
                 <a class="btn btn-primary cat-card-action" href="/products#spices">
-                  Browse Spices Catalog (13+ Items) <i class="fa-solid fa-chevron-right"></i>
+                  Browse Spices Catalog (13+ Items) <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
                 </a>
               </div>
             </div>
@@ -308,7 +314,7 @@
             <div class="category-showcase-card active">
               <div class="cat-card-header">
                 <div class="cat-card-icon-wrapper flex-center cat-icon-green">
-                  <i class="fa-solid fa-carrot"></i>
+                  <i class="fa-solid fa-carrot" aria-hidden="true"></i>
                 </div>
                 <span class="cat-card-badge cat-badge-green">Active Ready-to-Ship Line</span>
               </div>
@@ -318,26 +324,26 @@
                   Direct farm sourcing and containerized ocean export of premium Indian Fresh Red Onions (Nashik / Mahuva grade), sorted, graded, and packed in ventilated mesh bags with strict phytosanitary and fumigation compliance.
                 </p>
                 <a class="btn btn-primary cat-card-action" href="/products#vegetables">
-                  Explore Fresh Vegetables (Onions) <i class="fa-solid fa-chevron-right"></i>
+                  Explore Fresh Vegetables (Onions) <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
                 </a>
               </div>
             </div>
 
             <!-- Division 3: Upcoming Divisions -->
-            <div class="category-showcase-card locked">
+            <div class="category-showcase-card locked cat-card-upcoming">
               <div class="cat-card-header">
-                <div class="cat-card-icon-wrapper flex-center cat-icon-muted">
-                  <i class="fa-solid fa-lock"></i>
+                <div class="cat-card-icon-wrapper flex-center cat-icon-slate">
+                  <i class="fa-solid fa-lock" aria-hidden="true"></i>
                 </div>
-                <span class="cat-card-badge cat-badge-muted">Upcoming Divisions</span>
+                <span class="cat-card-badge cat-badge-slate">Upcoming Divisions</span>
               </div>
               <div class="cat-card-info">
                 <h3 class="cat-card-title">Upcoming Divisions</h3>
                 <p class="cat-card-desc">
                   Additional export divisions are currently under development. Contact our trade desk for early procurement inquiries or bespoke sourcing requirements.
                 </p>
-                <a class="btn btn-primary cat-card-action btn-muted" href="/inquiry?category=upcoming">
-                  Inquire for Upcoming Divisions <i class="fa-solid fa-arrow-right"></i>
+                <a class="btn btn-primary cat-card-action btn-slate" href="/inquiry?category=upcoming">
+                  Inquire for Upcoming Divisions <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                 </a>
               </div>
             </div>
@@ -367,8 +373,8 @@
                 <span class="hs-code-tag">HS CODE: 09103020</span>
                 <h3 class="product-title">Dried Turmeric Finger</h3>
                 <p class="product-desc">Premium quality dried whole turmeric rhizomes, double polished to yield bright yellow-gold skin. Min 3.5% Curcumin.</p>
-                <div class="product-actions product-actions-spaced">
-                  <a href="/products#turmeric" class="btn btn-primary btn-product-catalog">View Turmeric Catalog <i class="fa-solid fa-arrow-right"></i></a>
+                <div class="product-actions mt-1rem">
+                  <a href="/products#turmeric" class="btn btn-primary btn-block-center">View Turmeric Catalog <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
                 </div>
               </div>
             </div>
@@ -383,8 +389,8 @@
                 <span class="hs-code-tag">HS CODE: 09093120</span>
                 <h3 class="product-title">Cumin Seeds (Jeera)</h3>
                 <p class="product-desc">Machine-cleaned and Sortex-purified dry cumin seeds. High essential oil concentration and rich aroma profile.</p>
-                <div class="product-actions product-actions-spaced">
-                  <a href="/products#cumin" class="btn btn-primary btn-product-catalog">View Cumin Catalog <i class="fa-solid fa-arrow-right"></i></a>
+                <div class="product-actions mt-1rem">
+                  <a href="/products#cumin" class="btn btn-primary btn-block-center">View Cumin Catalog <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
                 </div>
               </div>
             </div>
@@ -399,8 +405,8 @@
                 <span class="hs-code-tag">HS CODE: 07031019</span>
                 <h3 class="product-title">Fresh Red Onion (Nashik Export Quality)</h3>
                 <p class="product-desc">Export-grade fresh Indian red onions from Nashik &amp; Mahuva regions. Graded 45-65mm / 55-75mm, packed in ventilated mesh bags for global destinations.</p>
-                <div class="product-actions product-actions-spaced">
-                  <a href="/products#vegetables" class="btn btn-primary btn-product-catalog">View Onion Catalog <i class="fa-solid fa-arrow-right"></i></a>
+                <div class="product-actions mt-1rem">
+                  <a href="/products#vegetables" class="btn btn-primary btn-block-center">View Onion Catalog <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
                 </div>
               </div>
             </div>
@@ -408,10 +414,10 @@
           </div>
 
           <!-- Section Bottom CTA: Redirect to Products Catalog -->
-          <div class="text-center cta-explore-wrap">
-            <a href="/products" class="btn btn-primary btn-gold btn-explore-all">
+          <div class="text-center mt-35rem">
+            <a href="/products" class="btn btn-primary btn-gold btn-explore-lg">
               <span>Explore All Export Sectors</span>
-              <i class="fa-solid fa-arrow-right-long"></i>
+              <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
             </a>
           </div>
         </div>
@@ -859,9 +865,9 @@
             An elite multi-commodity merchant exporter and international trading house based in India. Connecting certified manufacturers and agricultural origins directly to global destinations with speed, technology, and absolute trust.
           </p>
           <div class="contact-socials">
-            <a href="https://wa.me/917600669179" class="social-circle-btn flex-center" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-            <a href="/contact" class="social-circle-btn flex-center" data-email-user="info" data-email-domain="myexportworld.com" aria-label="Email MY EXPORT WORLD"><i class="fa-regular fa-envelope"></i></a>
-            <a href="/about" class="social-circle-btn flex-center" aria-label="MY EXPORT WORLD Company Profile"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://wa.me/917600669179" class="social-circle-btn flex-center" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+            <a href="/contact" class="social-circle-btn flex-center protected-email" data-user="info" data-domain="myexportworld.com" aria-label="Email MY EXPORT WORLD"><i class="fa-regular fa-envelope" aria-hidden="true"></i></a>
+            <a href="/about" class="social-circle-btn flex-center" aria-label="About MY EXPORT WORLD"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
           </div>
         </div>
         
@@ -884,15 +890,15 @@
           <h5>Direct Contact</h5>
           <ul class="footer-contact-list">
             <li class="footer-contact-item">
-              <i class="fa-solid fa-location-dot"></i>
-              <span>129/2, Sector 6B, Gandhinagar, Gujarat 382006, India</span>
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <span>129/2, Sector 6B, Gandhinagar, 382006, Gujarat, India</span>
             </li>
             <li class="footer-contact-item">
-              <i class="fa-solid fa-envelope"></i>
-              <a href="/contact" data-email-user="info" data-email-domain="myexportworld.com" data-email-text="true">Contact Export Desk</a>
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              <a href="/contact" class="protected-email" data-user="info" data-domain="myexportworld.com" data-show-text="true" aria-label="Email Trade Desk">Email Trade Desk</a>
             </li>
             <li class="footer-contact-item">
-              <i class="fa-solid fa-phone"></i>
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
               <div>
                 <a href="tel:+917600669179">+91 76006 69179</a><br>
                 <a href="tel:+919974873395">+91 99748 73395</a>
@@ -906,7 +912,7 @@
       <!-- Footer Copyright row -->
       <div class="footer-bottom">
         <div class="footer-copyright">
-          &copy; 2026 <strong>MY EXPORT WORLD</strong>. All Rights Reserved. | 129/2, Sector 6B, Gandhinagar, Gujarat, India.
+          &copy; 2026 <strong>MY EXPORT WORLD</strong>. All Rights Reserved. | 129/2, Sector 6B, Gandhinagar, Gujarat 382006, India.
         </div>
 
       </div>
@@ -917,11 +923,11 @@
   <div class="floating-cta-container">
     <!-- Floating Direct Call -->
     <a href="tel:+917600669179" class="float-bubble float-call flex-center" aria-label="Call Sourcing Desk">
-      <i class="fa-solid fa-phone"></i>
+      <i class="fa-solid fa-phone" aria-hidden="true"></i>
     </a>
     <!-- Floating WhatsApp -->
     <a href="https://wa.me/917600669179?text=Hi%20MY%20EXPORT%20WORLD,%20I%20am%20interested%20in%20your%20products." class="float-bubble float-whatsapp flex-center" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
-      <i class="fa-brands fa-whatsapp"></i>
+      <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
     </a>
   </div>
 
@@ -930,16 +936,16 @@
   <!-- Floating Toast Messages Container -->
   <div class="toast-container" id="toastContainer"></div>
 
-  <!-- Firebase Cloud Database SDKs (Deferred for non-blocking render) -->
+  <!-- Firebase Cloud Database SDKs (Deferred) -->
   <script defer src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
   <script defer src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
   
-  <!-- Hidden Google Translate Element (lazy-loaded on demand by script.js) -->
-  <div id="google_translate_element" class="hidden-translate-widget"></div>
+  <!-- Hidden Google Translate Element (Lazy-loaded on demand via script.js) -->
+  <div id="google_translate_element" class="is-hidden"></div>
 
-  <!-- JavaScript Logics (Deferred) -->
+  <!-- JavaScript Logics (Deferred & Minified) -->
   <script defer src="auto-blog-engine.js"></script>
-  <script defer src="script.js?v=20261203"></script>
+  <script defer src="script.min.js?v=20261203-1"></script>
   
 </body>
 </html>

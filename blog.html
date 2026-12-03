@@ -68,7 +68,6 @@
         "name": "MY EXPORT WORLD",
         "image": "https://www.myexportworld.com/images/logo.png",
         "telephone": "+917600669179",
-        "email": "info@myexportworld.com",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "129/2, Sector 6B",
@@ -109,6 +108,14 @@
   <meta property="twitter:description" content="Stay updated with real-time operational knowledge, customs procedures, ocean freight shipping guidelines, letters of credit (L/C), and international trade laws.">
   <meta property="twitter:image" content="https://www.myexportworld.com/images/logo.png">
   
+  <!-- Preconnect & Async Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap"></noscript>
+
   <!-- Favicons and Device App Icons (Google Search Standard) -->
   <link rel="icon" type="image/png" sizes="192x192" href="favicon-192x192.png">
   <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png">
@@ -123,7 +130,8 @@
   
   <!-- FontAwesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript></noscript>
 </head>
 <body>
 
@@ -132,7 +140,7 @@
        ========================================================================== -->
   <header class="header" id="mainHeader">
     <div class="container">
-      <a href="index.html" class="logo-container" style="text-decoration: none; color: inherit;">
+      <a href="/" class="logo-container" style="text-decoration: none; color: inherit;">
         <img src="images/logo.webp" alt="MY EXPORT WORLD Logo" title="MY EXPORT WORLD Logo" class="logo-img" width="45" height="45">
         <div class="logo-text">
           <span class="logo-title">MY EXPORT WORLD</span>
@@ -143,12 +151,12 @@
       <!-- Desktop Navigation Menu -->
       <nav>
         <ul class="nav-menu" id="navMenu">
-          <li><a class="nav-link" href="index.html">Home</a></li>
-          <li><a class="nav-link" href="products.html">Products</a></li>
-          <li><a class="nav-link" href="certificates.html">Certificates</a></li>
-          <li><a class="nav-link" href="about.html">About Us</a></li>
-          <li><a class="nav-link" href="contact.html">Contact Us</a></li>
-          <li><a class="nav-link active" href="blog.html">Blog</a></li>
+          <li><a class="nav-link" href="/">Home</a></li>
+          <li><a class="nav-link" href="/products">Products</a></li>
+          <li><a class="nav-link" href="/certificates">Certificates</a></li>
+          <li><a class="nav-link" href="/about">About Us</a></li>
+          <li><a class="nav-link" href="/contact">Contact Us</a></li>
+          <li><a class="nav-link active" href="/blog">Blog</a></li>
         </ul>
       </nav>
       
@@ -167,7 +175,7 @@
           </div>
         </div>
 
-        <a href="inquiry.html" class="nav-cta" id="navCtaBtn" aria-label="Request Quote from Indian Spices Wholesale Exporter">Inquire Now</a>
+        <a href="/inquiry" class="nav-cta" id="navCtaBtn" aria-label="Request Quote from Indian Spices Wholesale Exporter">Inquire Now</a>
         <!-- Mobile Nav Toggle -->
         <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Navigation">
           <span></span>
@@ -224,7 +232,7 @@
             <!-- Article 1: Today's Official Auto Report -->
             <div class="blog-card">
               <div class="blog-card-img-wrapper">
-                <img src="images/psyllium_husk.webp" alt="Psyllium Husk Quality Bulletin" class="blog-card-img" onerror="this.src='images/blog_freight.webp';">
+                <img src="images/psyllium_husk.webp" alt="Psyllium Husk Quality Bulletin" class="blog-card-img" width="400" height="260" loading="lazy" onerror="this.src='images/blog_freight.webp';">
               </div>
               <div class="blog-card-body">
                 <div class="blog-card-meta">
@@ -245,7 +253,7 @@
             <!-- Article 2: Turmeric Finger -->
             <div class="blog-card">
               <div class="blog-card-img-wrapper">
-                <img src="images/blog_turmeric.webp" alt="Turmeric Finger Sourcing" class="blog-card-img" onerror="this.src='images/blog_freight.webp';">
+                <img src="images/blog_turmeric.webp" alt="Turmeric Finger Sourcing" class="blog-card-img" width="400" height="260" loading="lazy" onerror="this.src='images/blog_freight.webp';">
               </div>
               <div class="blog-card-body">
                 <div class="blog-card-meta">
@@ -266,7 +274,7 @@
             <!-- Article 3: Freight Logistics -->
             <div class="blog-card">
               <div class="blog-card-img-wrapper">
-                <img src="images/blog_freight.webp" alt="Ocean Freight Shipping" class="blog-card-img" onerror="this.src='images/blog_freight.webp';">
+                <img src="images/blog_freight.webp" alt="Ocean Freight Shipping" class="blog-card-img" width="400" height="260" loading="lazy" onerror="this.src='images/blog_freight.webp';">
               </div>
               <div class="blog-card-body">
                 <div class="blog-card-meta">
@@ -330,13 +338,13 @@
         <div class="footer-links-col">
           <h5>Core Links</h5>
           <ul class="footer-links">
-            <li><a href="index.html" class="footer-link-item">Home Page</a></li>
-            <li><a href="products.html" class="footer-link-item">Commodity Catalog</a></li>
-            <li><a href="certificates.html" class="footer-link-item">Certificates &amp; Licenses</a></li>
-            <li><a href="about.html" class="footer-link-item">Founding Partners</a></li>
-            <li><a href="contact.html" class="footer-link-item">Direct Sourcing Desk</a></li>
-            <li><a href="blog.html" class="footer-link-item">Daily Export Insights</a></li>
-            <li><a href="inquiry.html" class="footer-link-item">Secure Quote Form</a></li>
+            <li><a href="/" class="footer-link-item">Home Page</a></li>
+            <li><a href="/products" class="footer-link-item">Commodity Catalog</a></li>
+            <li><a href="/certificates" class="footer-link-item">Certificates &amp; Licenses</a></li>
+            <li><a href="/about" class="footer-link-item">Founding Partners</a></li>
+            <li><a href="/contact" class="footer-link-item">Direct Sourcing Desk</a></li>
+            <li><a href="/blog" class="footer-link-item">Daily Export Insights</a></li>
+            <li><a href="/inquiry" class="footer-link-item">Secure Quote Form</a></li>
           </ul>
         </div>
         
@@ -395,11 +403,9 @@
   <script defer src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
   <script defer src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
   
-  <!-- Hidden Google Translate Element (invisible, used by API) -->
-  <div id="google_translate_element" style="display:none;"></div>
+  <!-- Hidden Google Translate Element (Lazy-loaded via script.min.js) -->
+  <div id="google_translate_element" class="is-hidden"></div>
 
-  <!-- JavaScript Logics -->
-  <script defer src="auto-blog-engine.js"></script>
   <script defer src="script.js?v=20261203"></script>
   
 </body>
