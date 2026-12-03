@@ -4,26 +4,28 @@
    Typography: Outfit (Headings) & Inter (Body)
    ========================================================================== */
 
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
 /* --- Brand Design Tokens --- */
 :root {
   /* Color System */
   --primary-blue: hsl(224, 76%, 35%);       /* #1349A0 - Deep Royal Cobalt */
   --primary-blue-light: hsl(224, 76%, 46%);
   --primary-blue-dark: hsl(224, 80%, 14%);   /* #05193B */
-  --accent-red: hsl(356, 79%, 46%);         /* #CE1728 - High-Contrast Crimson */
-  --accent-red-hover: hsl(356, 79%, 38%);
+  --accent-red: hsl(356, 79%, 48%);         /* #D41A2B - Deep Vibrant Crimson */
+  --accent-red-hover: hsl(356, 79%, 40%);
   --accent-yellow: hsl(42, 100%, 50%);       /* #FFAA00 - Warm Rich Golden */
   
   /* Neutral Palette */
   --bg-main: hsl(215, 20%, 98%);             /* Ice-cool soft slate backdrop */
   --bg-card: hsl(0, 0%, 100%);
   --text-dark: hsl(224, 45%, 16%);           /* Deep high-contrast Slate Navy */
-  --text-muted: hsl(220, 15%, 38%);          /* High-contrast accessible grey subtext */
+  --text-muted: hsl(220, 12%, 52%);          /* Neutral grey subtext */
   --text-light: hsl(0, 0%, 98%);
   --border-light: hsl(215, 16%, 90%);
   
   /* Status Colors */
-  --success: hsl(154, 84%, 27%);             /* High-contrast emerald green (>= 4.5:1 with white) */
+  --success: hsl(150, 84%, 38%);             /* Soft vibrant emerald green */
   --warning: hsl(38, 100%, 50%);
   
   /* Typography */
@@ -2056,10 +2058,10 @@ body {
 }
 
 .social-circle-btn {
-  width: 44px;
-  height: 44px;
+  width: 42px;
+  height: 42px;
   border-radius: 50%;
-  background-color: rgba(255, 255, 255, 0.12);
+  background-color: rgba(255, 255, 255, 0.06);
   color: #ffffff;
   font-size: 1.1rem;
   transition: var(--transition-smooth);
@@ -2720,11 +2722,11 @@ body {
 }
 
 .footer-brand h4 span {
-  color: #ff6b78;
+  color: var(--accent-red);
 }
 
 .footer-brand p {
-  color: rgba(255, 255, 255, 0.86);
+  color: rgba(255, 255, 255, 0.6);
   line-height: 1.7;
   margin-bottom: 1.8rem;
   max-width: 320px;
@@ -2747,28 +2749,24 @@ body {
   left: 0;
   width: 35px;
   height: 2px;
-  background-color: #ff6b78;
+  background-color: var(--accent-red);
 }
 
 .footer-links {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 0.35rem;
+  gap: 0.8rem;
 }
 
 .footer-link-item {
-  color: rgba(255, 255, 255, 0.88);
+  color: rgba(255, 255, 255, 0.6);
   cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 0.35rem 0;
   transition: var(--transition-fast);
 }
 
 .footer-link-item:hover {
-  color: #ff8a95;
+  color: var(--accent-red);
   transform: translateX(5px);
 }
 
@@ -2776,45 +2774,38 @@ body {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  gap: 1rem;
 }
 
 .footer-contact-item {
   display: flex;
   align-items: flex-start;
   gap: 0.8rem;
-  color: rgba(255, 255, 255, 0.88);
+  color: rgba(255, 255, 255, 0.6);
 }
 
 .footer-contact-item i {
-  color: #ff6b78;
+  color: var(--accent-red);
   font-size: 1.1rem;
-  margin-top: 0.75rem;
-}
-
-.footer-contact-item a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  color: rgba(255, 255, 255, 0.92);
+  margin-top: 0.2rem;
 }
 
 .footer-contact-item a:hover {
-  color: #ff8a95;
+  color: var(--accent-red);
 }
 
 .footer-bottom {
-  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
   padding-top: 2rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  color: rgba(255, 255, 255, 0.82);
-  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 0.8rem;
 }
 
 .footer-copyright strong {
-  color: #ffffff;
+  color: rgba(255, 255, 255, 0.7);
 }
 
 .footer-admin-trigger {
@@ -4752,97 +4743,4 @@ body {
     bottom: calc(1.2rem + env(safe-area-inset-bottom, 0px));
     right: calc(1.2rem + env(safe-area-inset-right, 0px));
   }
-}
-
-/* 4. Utility & Homepage Section Classes (Zero Inline Styles + WCAG AA Contrast) */
-.header-controls {
-  gap: 1.2rem;
-}
-
-.export-divisions-section {
-  background: var(--bg-card);
-  border-bottom: 1px solid var(--border-light);
-}
-
-.featured-commodities-section {
-  background: var(--bg-main);
-  border-bottom: 1px solid var(--border-light);
-}
-
-.mt-2rem {
-  margin-top: 2rem;
-}
-
-.mt-1rem {
-  margin-top: 1rem;
-}
-
-.mt-35rem {
-  margin-top: 3.5rem;
-}
-
-.cat-icon-red {
-  color: var(--accent-red);
-  background: rgba(206, 23, 40, 0.08);
-}
-
-.cat-badge-red {
-  background: rgba(206, 23, 40, 0.08);
-  color: #b91c1c;
-}
-
-.cat-icon-green {
-  color: #15803d;
-  background: rgba(21, 128, 61, 0.1);
-}
-
-.cat-badge-green {
-  background: rgba(21, 128, 61, 0.1);
-  color: #166534;
-}
-
-.cat-card-upcoming {
-  background: linear-gradient(135deg, rgba(75, 85, 99, 0.04) 0%, rgba(75, 85, 99, 0.08) 100%);
-  border: 1.5px dashed rgba(75, 85, 99, 0.35);
-}
-
-.cat-icon-slate {
-  color: #4b5563;
-  background: rgba(75, 85, 99, 0.1);
-}
-
-.cat-badge-slate {
-  background: rgba(75, 85, 99, 0.1);
-  color: #374151;
-}
-
-.btn-slate {
-  background: #4b5563 !important;
-  border-color: #4b5563 !important;
-  color: #ffffff !important;
-}
-
-.sub-products-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 2rem;
-}
-
-.btn-block-center {
-  width: 100%;
-  text-align: center;
-  text-decoration: none;
-}
-
-.btn-explore-lg {
-  font-size: 1.05rem;
-  padding: 1.1rem 2.8rem;
-  text-decoration: none;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.8rem;
-}
-
-.is-hidden {
-  display: none;
 }

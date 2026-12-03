@@ -297,33 +297,11 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }
 
-    // Lazy-load Google Translate only when needed (non-English or user opens language menu)
-    let gtScriptLoaded = false;
-    function loadGoogleTranslateScript() {
-      if (gtScriptLoaded || document.getElementById('gt-element-script')) return;
-      gtScriptLoaded = true;
-      window.googleTranslateElementInit = function () {
-        if (window.google && window.google.translate) {
-          new window.google.translate.TranslateElement({
-            pageLanguage: 'en',
-            includedLanguages: 'ar,bn,zh-CN,nl,fr,de,hi,id,ja,ko,ms,pt,ru,es,sw,th,tr,ur,vi',
-            autoDisplay: false
-          }, 'google_translate_element');
-        }
-      };
-      const s = document.createElement('script');
-      s.id = 'gt-element-script';
-      s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
-      s.async = true;
-      document.body.appendChild(s);
-    }
-
     // Ensure cookie is synchronized on page load if saved in localStorage
     const initialLang = getCurrentLang();
     if (initialLang && initialLang !== 'en') {
       // Set cookie on all domain variants so GT picks it up on this page
       setGoogTransCookie(initialLang);
-      loadGoogleTranslateScript();
     } else if (initialLang === 'en') {
       // If English is selected, ensure all stale cookies are cleared
       clearAllGoogTransCookies();
@@ -332,7 +310,6 @@ document.addEventListener('DOMContentLoaded', () => {
     // Toggle dropdown open/close
     toggleBtn.addEventListener('click', (e) => {
       e.stopPropagation();
-      loadGoogleTranslateScript();
       selector.classList.toggle('open');
     });
 
@@ -476,7 +453,7 @@ document.addEventListener('DOMContentLoaded', () => {
       dateFormatted: "May 29, 2026",
       title: "Navigating Ocean Freight: Essential Guide to FCL & LCL Logistics",
       category: "Logistics & Shipping",
-      coverImage: "images/blog_freight.webp",
+      coverImage: "images/blog_freight.png",
       readTime: "6 min read",
       teaserSummary: "Understand container sizing, FOB vs CIF shipping terms, booking ocean cargo lines, and optimizing transit times for large volume shipments.",
       bodyContent: `<p>For international buyers sourcing bulk raw materials or agricultural products from India, selecting the correct ocean freight mode is the single most critical decision impacting your final landed costs and supply chain predictability. Understanding the operational differences between <strong>Full Container Load (FCL)</strong> and <strong>Less than Container Load (LCL)</strong> shipping ensures your goods arrive on time and under budget.</p>
@@ -539,7 +516,7 @@ document.addEventListener('DOMContentLoaded', () => {
       dateFormatted: "May 28, 2026",
       title: "Securing Trade Payments: A Sourcing Guide to Letters of Credit (L/C)",
       category: "Trade Finance & Laws",
-      coverImage: "images/blog_finance.webp",
+      coverImage: "images/blog_finance.png",
       readTime: "5 min read",
       teaserSummary: "A comprehensive analysis of Bank compliance, avoiding contract discrepancies, international payment securities, and high-value trade finance.",
       bodyContent: `<p>In high-volume international trade, establishing mutual trust between global buyers and suppliers is crucial. The primary tool utilized by Fortune 500 importers to eliminate payment risk is the <strong>Letter of Credit (L/C)</strong>. When backed by the internationally recognized rules of the <em>ICC Uniform Customs and Practice for Documentary Credits (UCP 600)</em>, an L/C guarantees that your funds are only released when the exact shipment terms are met.</p>
@@ -571,7 +548,7 @@ document.addEventListener('DOMContentLoaded', () => {
       dateFormatted: "May 27, 2026",
       title: "Seamless Port Clearance: The Essential Customs Documentation Checklist",
       category: "Customs & Compliance",
-      coverImage: "images/blog_customs.webp",
+      coverImage: "images/blog_customs.png",
       readTime: "4 min read",
       teaserSummary: "Review the absolute mandatory documentation including phytosanitary clearances, Certificates of Origin, and Bill of Lading requirements.",
       bodyContent: `<p>Entering international waters requires a rigorous paper trail. Whether you are importing into the European Union, the United States, or the GCC region, customs brokers require precise, legally vetted clearances to prevent demurrage charges and port delays. Review this absolute checklist to ensure compliance on your next import consignment.</p>
@@ -639,7 +616,7 @@ document.addEventListener('DOMContentLoaded', () => {
       dateFormatted: "June 23, 2026",
       title: "Sourcing Indian Spices: A Comprehensive Guide to Quality Grades, Global Demand, and Compliance",
       category: "Customs & Compliance",
-      coverImage: "images/blog_spices.webp",
+      coverImage: "images/blog_spices.png",
       readTime: "5 min read",
       teaserSummary: "Analyze international demand, quality grades, chemical benchmarks (curcumin, volatile oil), and import compliance checklist for Indian spices sourcing.",
       bodyContent: `<p>India has earned its historical title as the 'Spices Bowl of the World' due to its diverse agro-climatic zones producing unmatched flavor profiles and aromatic compounds. Today, international food corporations, retail chains, and spice processors look to partner with a trusted <strong>spices exporter from india</strong> to secure steady raw material streams. Sourcing high-quality agricultural commodities requires navigating complex international quality grades, phytosanitary requirements, and import safety laws.</p>
@@ -704,7 +681,7 @@ document.addEventListener('DOMContentLoaded', () => {
       dateFormatted: "June 23, 2026",
       title: "Indian Turmeric: Analyzing Global Demand, Curcumin Quality Standards, and Export Compliance",
       category: "Customs & Compliance",
-      coverImage: "images/blog_turmeric.webp",
+      coverImage: "images/blog_turmeric.png",
       readTime: "5 min read",
       teaserSummary: "Analyze international demand, active curcumin grades (Nizamabad, Erode, Alleppey), laboratory checks, and import biosecurity parameters for Indian Turmeric sourcing.",
       bodyContent: `<p>Known as the 'Golden Spice', Indian Turmeric (scientifically named <em>Curcuma longa</em>) is highly sought after across global markets. Renowned for its rich yellow-orange pigment, distinct warm aroma, and high concentration of the active compound curcumin, Indian turmeric represents more than 75% of global turmeric exports. Whether for pharmaceutical applications, functional foods, or culinary spice blending, partnering with a trusted <strong>turmeric exporter from india</strong> or a verified <strong>turmeric supplier india</strong> is essential for sourcing high-grade bulk consignments.</p>
@@ -767,7 +744,7 @@ document.addEventListener('DOMContentLoaded', () => {
       dateFormatted: "June 23, 2026",
       title: "Sourcing Premium Cumin Seeds: Global Demand, Quality Grades, and Export Regulations",
       category: "Customs & Compliance",
-      coverImage: "images/blog_cumin.webp",
+      coverImage: "images/blog_cumin.png",
       readTime: "5 min read",
       teaserSummary: "Analyze international demand, quality grades (Singapore, Europe, Gulf), Sortex cleaning, pesticide limits, and import compliance for Indian Cumin (Jeera) sourcing.",
       bodyContent: `<p>Known as one of the most essential commodities in the international spice trade, Cumin (scientifically named <em>Cuminum cyminum</em>) or <strong>Jeera</strong> is prized globally for its warm, earthy aroma and culinary versatility. As food safety norms tighten across Europe, North America, and the Middle East, understanding the key quality grades, processing specifications, and trade regulations is crucial for anyone engaging with a <strong>cumin seeds exporter india</strong> or a general <strong>indian spices exporter</strong>.</p>
@@ -829,7 +806,7 @@ document.addEventListener('DOMContentLoaded', () => {
       dateFormatted: "June 23, 2026",
       title: "Psyllium Husk: Global Demand for Dietary Fiber, Purity Grades, and Export Quality Standards",
       category: "Customs & Compliance",
-      coverImage: "images/blog_psyllium.webp",
+      coverImage: "images/blog_psyllium.png",
       readTime: "5 min read",
       teaserSummary: "Examine the rising global request for psyllium soluble fiber, technical purity levels (95%-99%), swell parameters, and FDA/EU food safety compliance checks.",
       bodyContent: `<p>Psyllium Husk (scientifically known as <em>Plantago ovata</em>) or <strong>Isabgol</strong> is a natural, soluble dietary fiber widely used in the global food, baking, and pharmaceutical industries. India is the undisputed world leader in psyllium production, accounting for over 85% of total global exports. As consumer preference shifts toward gut health, high-fiber diets, and organic gluten-free food options, sourcing from a verified <strong>psyllium husk exporter india</strong> or a reliable <strong>psyllium husk supplier india</strong> is highly strategic for B2B buyers.</p>
@@ -892,7 +869,7 @@ document.addEventListener('DOMContentLoaded', () => {
       dateFormatted: "June 23, 2026",
       title: "Dry Red Chilli Sourcing: Analyzing Global Market Demand, ASTA Color, and Export Compliance",
       category: "Customs & Compliance",
-      coverImage: "images/blog_chilli.webp",
+      coverImage: "images/blog_chilli.png",
       readTime: "5 min read",
       teaserSummary: "Analyze global red chilli varieties (Guntur Teja, Sannam, Byadagi), pungency parameters, ASTA color values, mycotoxin controls, and customs standards.",
       bodyContent: `<p>Dry Red Chilli (scientifically classified as <em>Capsicum annuum</em>) is one of the most widely traded spice commodities in the world. As the largest producer, consumer, and exporter of chillies globally, India—particularly the Guntur region in Andhra Pradesh—serves as the main sourcing hub. Sourcing chillies requires deep understanding of varieties, heat levels (measured in Scoville Heat Units, SHU), color values (measured by ASTA standards), and stringent food safety protocols enforced by a professional <strong>red chilli exporter india</strong> or a general <strong>spices exporter from india</strong>.</p>
@@ -995,7 +972,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       card.innerHTML = `
         <div class="blog-card-img-wrapper">
-          <img src="${escapeHTML(post.thumbnailImage || post.coverImage)}" alt="${escapeHTML(post.title)}" title="${escapeHTML(post.title)}" loading="lazy" width="400" height="260" class="blog-card-img" onerror="this.src='images/blog_freight.webp';">
+          <img src="${escapeHTML(post.thumbnailImage || post.coverImage)}" alt="${escapeHTML(post.title)}" title="${escapeHTML(post.title)}" loading="lazy" class="blog-card-img" onerror="this.src='images/blog_freight.png';">
         </div>
         <div class="blog-card-body">
           <div class="blog-card-meta">
@@ -1044,7 +1021,7 @@ document.addEventListener('DOMContentLoaded', () => {
       </div>
 
       <div class="blog-article-cover-wrapper">
-        <img src="${escapeHTML(post.coverImage)}" alt="${escapeHTML(post.title)}" width="800" height="450" class="blog-article-cover" onerror="this.src='images/blog_freight.webp';">
+        <img src="${escapeHTML(post.coverImage)}" alt="${escapeHTML(post.title)}" class="blog-article-cover" onerror="this.src='images/blog_freight.png';">
       </div>
 
       <div class="blog-article-content">
@@ -1205,7 +1182,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "09103020",
       category: "turmeric",
       badge: "Double Polished",
-      image: "images/turmeric_finger.webp",
+      image: "images/turmeric_finger.jpg",
       description: "Premium quality dried whole turmeric rhizomes, double polished to yield bright yellow-gold skin. Min 3.5% Curcumin.",
       specs: [
         { name: "Curcumin", value: "Min 3.5%" },
@@ -1221,7 +1198,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "09103030",
       category: "turmeric",
       badge: "Ultra-Fine Ground",
-      image: "images/turmeric_powder.webp",
+      image: "images/turmeric_powder.jpg",
       description: "Pure ground turmeric spice, processed under hygienic conditions to preserve active aroma and essential oils.",
       specs: [
         { name: "Curcumin", value: "Min 3.8%" },
@@ -1239,7 +1216,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "12119032",
       category: "psyllium",
       badge: "99% Ultra-Pure",
-      image: "images/psyllium_husk.webp",
+      image: "images/psyllium_husk.png",
       description: "Premium whole seed husks of Plantago ovata, serving as an exceptional soluble dietary fiber.",
       specs: [
         { name: "Purity Grade", value: "99% (Swell Index 45ml/g)" },
@@ -1255,7 +1232,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "12119033",
       category: "psyllium",
       badge: "Milled Fiber",
-      image: "images/psyllium_powder.webp",
+      image: "images/psyllium_powder.png",
       description: "Fine ground psyllium husk powder, ideal for easy blending into dietary supplements and bakery products.",
       specs: [
         { name: "Purity Grade", value: "98% (40-60 mesh)" },
@@ -1273,7 +1250,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "09093120",
       category: "cumin",
       badge: "Sortex Cleaned",
-      image: "images/cumin_seeds.webp",
+      image: "images/cumin_seeds.png",
       description: "Premium grade machine-cleaned and Sortex-purified dry cumin seeds.",
       specs: [
         { name: "Purity", value: "Min 99%" },
@@ -1289,7 +1266,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "09093200",
       category: "cumin",
       badge: "Aromatic Ground",
-      image: "images/cumin_powder.webp",
+      image: "images/cumin_powder.png",
       description: "Pure ground cumin spice, milled under cold processing to preserve natural volatile oils.",
       specs: [
         { name: "Volatile Oil", value: "Min 1.5%" },
@@ -1307,7 +1284,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "09042211",
       category: "chilli",
       badge: "Stemless Grade-A",
-      image: "images/chilli_whole.webp",
+      image: "images/chilli_whole.png",
       description: "Premium sun-dried stemless red chilli pods featuring deep color and pungency rating.",
       specs: [
         { name: "Variety", value: "Guntur S17 / Teja" },
@@ -1323,7 +1300,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "09042212",
       category: "chilli",
       badge: "Vibrant Pungent",
-      image: "images/chilli_powder.webp",
+      image: "images/chilli_powder.png",
       description: "Finely ground premium red chilli powder, delivering consistent heat and rich red coloring.",
       specs: [
         { name: "Pungency", value: "60,000 - 80,000 SHU" },
@@ -1341,7 +1318,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "09083110",
       category: "cardamom",
       badge: "Bold Green Pods",
-      image: "images/cardamom_whole.webp",
+      image: "images/cardamom_whole.jpg",
       description: "Handpicked premium green cardamom pods with intense aroma and high essential oil content.",
       specs: [
         { name: "Grade", value: "7mm - 8mm Bold" },
@@ -1357,7 +1334,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "09083200",
       category: "cardamom",
       badge: "Aromatic Ground",
-      image: "images/cardamom_powder.webp",
+      image: "images/cardamom_powder.jpg",
       description: "Freshly ground pure cardamom spice, milled from whole green pods to retain volatile aroma.",
       specs: [
         { name: "Mesh Size", value: "50 - 60 mesh" },
@@ -1375,7 +1352,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "09041110",
       category: "black_pepper",
       badge: "Tellicherry / MG1",
-      image: "images/black_pepper.webp",
+      image: "images/black_pepper.jpg",
       description: "Sun-dried whole black peppercorns harvested from Kerala's Malabar coast. High piperine pungency.",
       specs: [
         { name: "Density", value: "550 - 600 g/l" },
@@ -1391,7 +1368,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "09041200",
       category: "black_pepper",
       badge: "Pure Ground Pepper",
-      image: "images/black_pepper_powder.webp",
+      image: "images/black_pepper_powder.jpg",
       description: "Finely ground pure black pepper powder delivering sharp pungency and rich woody aroma.",
       specs: [
         { name: "Piperine", value: "Min 4.0%" },
@@ -1409,7 +1386,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "09109914",
       category: "ajwain",
       badge: "Sortex Cleaned",
-      image: "images/ajwain_seeds.webp",
+      image: "images/ajwain_seeds.jpg",
       description: "Machine-cleaned aromatic Carom seeds rich in essential thymol oils and medicinal warmth.",
       specs: [
         { name: "Thymol Content", value: "Min 3.5%" },
@@ -1425,7 +1402,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "09109990",
       category: "ajwain",
       badge: "Herbal Ground",
-      image: "images/ajwain_powder.webp",
+      image: "images/ajwain_powder.jpg",
       description: "Hygienically milled pure Carom seed powder, retaining active essential oil and pungent aroma.",
       specs: [
         { name: "Thymol Value", value: "High Potency" },
@@ -1443,7 +1420,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "09109929",
       category: "curry_leaves",
       badge: "Shade Dried",
-      image: "images/curry_leaves_crushed.webp",
+      image: "images/curry_leaves_crushed.jpg",
       description: "Shade-dried crushed green curry leaves, preserving natural green color and pungent herbal aroma.",
       specs: [
         { name: "Process", value: "Low-Temp Shade Dried" },
@@ -1459,7 +1436,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "09109990",
       category: "curry_leaves",
       badge: "Micro-Fine Powder",
-      image: "images/curry_leaves_powder.webp",
+      image: "images/curry_leaves_powder.jpg",
       description: "Fine ground curry leaf powder, rich in natural antioxidants and essential culinary aroma.",
       specs: [
         { name: "Mesh Size", value: "60 - 80 mesh" },
@@ -1477,7 +1454,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "09071000",
       category: "clove",
       badge: "Handpicked Headed",
-      image: "images/clove_whole.webp",
+      image: "images/clove_whole.jpg",
       description: "Sun-dried whole cloves with intact heads, rich in natural eugenol oil and warming aroma.",
       specs: [
         { name: "Eugenol Content", value: "Min 15% - 18%" },
@@ -1493,7 +1470,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "09072000",
       category: "clove",
       badge: "High Oil Ground",
-      image: "images/clove_powder.webp",
+      image: "images/clove_powder.jpg",
       description: "Finely milled pure clove powder delivering concentrated eugenol aroma and warm spicy pungency.",
       specs: [
         { name: "Eugenol Value", value: "Min 14%" },
@@ -1511,7 +1488,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "12075090",
       category: "mustard",
       badge: "Bold Sortex Cleaned",
-      image: "images/mustard_seeds.webp",
+      image: "images/mustard_seeds.jpg",
       description: "Machine-cleaned and Sortex-purified bold yellow and small black mustard seeds. High oil yield.",
       specs: [
         { name: "Variety", value: "Bold Yellow & Small Black" },
@@ -1529,7 +1506,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "09096130",
       category: "fennel",
       badge: "Sortex Cleaned",
-      image: "images/fennel_seeds.webp",
+      image: "images/fennel_seeds.png",
       description: "Machine-cleaned and Sortex-purified aromatic green Fennel seeds (Saunf). Sourced from Gujarat and Rajasthan.",
       specs: [
         { name: "Purity", value: "Min 99%" },
@@ -1545,7 +1522,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "09096230",
       category: "fennel",
       badge: "Aromatic Ground",
-      image: "images/fennel_powder.webp",
+      image: "images/fennel_powder.png",
       description: "Finely ground pure fennel seed spice, cool milled to preserve sweet aromatic flavor and essential anise oils.",
       specs: [
         { name: "Mesh Size", value: "50 - 60 mesh" },
@@ -1563,7 +1540,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "09092110",
       category: "coriander",
       badge: "Green Eagle Quality",
-      image: "images/coriander_seeds.webp",
+      image: "images/coriander_seeds.png",
       description: "Whole sun-dried golden and green coriander seeds, thoroughly machine cleaned and graded for export.",
       specs: [
         { name: "Variety", value: "Eagle / Scoop / Super Green" },
@@ -1579,7 +1556,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "09092200",
       category: "coriander",
       badge: "Cold Milled",
-      image: "images/coriander_powder.webp",
+      image: "images/coriander_powder.png",
       description: "Hygienically cold-milled pure coriander seed powder, preserving fresh herbal aroma and citrus notes.",
       specs: [
         { name: "Mesh Size", value: "50 - 60 mesh" },
@@ -1597,7 +1574,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "09061110",
       category: "cinnamon",
       badge: "Ceylonese / Cassia Grade",
-      image: "images/cinnamon_sticks.webp",
+      image: "images/cinnamon_sticks.png",
       description: "Premium whole rolled cinnamon bark quills with rich sweet woody aroma and high cinnamaldehyde oil content.",
       specs: [
         { name: "Grade", value: "ALBA / C5 Special / Bold Cassia" },
@@ -1613,7 +1590,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "09062000",
       category: "cinnamon",
       badge: "Sweet Spicy Ground",
-      image: "images/cinnamon_powder.webp",
+      image: "images/cinnamon_powder.png",
       description: "Pure finely ground cinnamon powder milled from selected bark quills, delivering intense sweet spice aroma.",
       specs: [
         { name: "Mesh Size", value: "60 - 80 mesh" },
@@ -1631,7 +1608,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hsCode: "07031019",
       category: "vegetables",
       badge: "A-Grade Export",
-      image: "images/onion.webp",
+      image: "images/onion.png",
       description: "Premium export-grade fresh Indian red onions from Nashik & Mahuva regions, packed in ventilated mesh bags for extended shelf life. Phytosanitary & fumigation certified for global markets.",
       specs: [
         { name: "Origin", value: "Nashik / Mahuva, India" },
@@ -1756,7 +1733,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       card.innerHTML = `
         <div class="product-img-wrapper">
-          <img src="${escapeHTML(prod.image)}" alt="${escapeHTML(prod.title)}" title="${escapeHTML(prod.title)}" loading="lazy" width="400" height="300" class="product-img" onerror="this.src='images/logo.webp';">
+          <img src="${escapeHTML(prod.image)}" alt="${escapeHTML(prod.title)}" title="${escapeHTML(prod.title)}" loading="lazy" class="product-img" onerror="this.src='images/logo.png';">
           ${prod.badge ? `<span class="product-badge">${escapeHTML(prod.badge)}</span>` : ''}
         </div>
         <div class="product-info">
@@ -2613,15 +2590,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 600);
   }
 
-  // --- Hydrate Protected Email Links (Anti-Spam Bot Obfuscation) ---
-  document.querySelectorAll('.protected-email[data-user][data-domain]').forEach(el => {
-    const addr = el.getAttribute('data-user') + '@' + el.getAttribute('data-domain');
-    el.setAttribute('href', 'mailto:' + addr);
-    if (el.getAttribute('data-show-text') === 'true') {
-      el.textContent = addr;
-    }
-  });
-
   // --- Dynamic Certificates Loader ---
   const isPdfCert = (src) => {
     if (!src || typeof src !== 'string') return false;
@@ -2680,7 +2648,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const pdfDoc = isPdfCert(c.image);
       const previewHTML = (c.image && !pdfDoc) ? (
         `<div style="padding: 1.25rem 1.5rem 0 1.5rem; text-align: center;">
-           <img src="${escapeHTML(c.image)}" alt="${escapeHTML(c.title)}" width="200" height="140" style="max-height: 140px; max-width: 100%; object-fit: contain; border-radius: var(--radius-sm); border: 1px solid var(--border-light); background: #fff; cursor: pointer;" onclick="openCertificateDocument(${idx})" onerror="this.style.display='none';">
+           <img src="${escapeHTML(c.image)}" alt="${escapeHTML(c.title)}" style="max-height: 140px; max-width: 100%; object-fit: contain; border-radius: var(--radius-sm); border: 1px solid var(--border-light); background: #fff; cursor: pointer;" onclick="openCertificateDocument(${idx})" onerror="this.style.display='none';">
          </div>`
       ) : '';
 
