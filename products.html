@@ -386,10 +386,11 @@
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 
   <!-- CSS Stylesheets -->
-  <link rel="stylesheet" href="style.css?v=20261122-20">
+  <link rel="stylesheet" href="style.min.css?v=20261203">
 
   <!-- FontAwesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 </head>
 
 <body>
@@ -400,7 +401,7 @@
   <header class="header" id="mainHeader">
     <div class="container">
       <a href="index.html" class="logo-container" style="text-decoration: none; color: inherit;">
-        <img src="images/logo.png" alt="MY EXPORT WORLD Logo" title="MY EXPORT WORLD Logo" class="logo-img" width="45"
+        <img src="images/logo.webp" alt="MY EXPORT WORLD Logo" title="MY EXPORT WORLD Logo" class="logo-img" width="45"
           height="45">
         <div class="logo-text">
           <span class="logo-title">MY EXPORT WORLD</span>
@@ -1091,11 +1092,11 @@
             absolute trust.
           </p>
           <div class="contact-socials">
-            <a href="https://wa.me/917600669179" class="social-circle-btn flex-center" target="_blank" rel="noopener"><i
+            <a href="https://wa.me/917600669179" class="social-circle-btn flex-center" target="_blank" rel="noopener noreferrer"><i
                 class="fa-brands fa-whatsapp"></i></a>
-            <a href="mailto:info@myexportworld.com" class="social-circle-btn flex-center"><i
+            <a href="/contact" class="social-circle-btn flex-center" data-email-user="info" data-email-domain="myexportworld.com" aria-label="Email MY EXPORT WORLD"><i
                 class="fa-regular fa-envelope"></i></a>
-            <a href="#" class="social-circle-btn flex-center"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="/about" class="social-circle-btn flex-center" aria-label="MY EXPORT WORLD Company Profile"><i class="fa-brands fa-linkedin-in"></i></a>
           </div>
         </div>
 
@@ -1123,7 +1124,7 @@
             </li>
             <li class="footer-contact-item">
               <i class="fa-solid fa-envelope"></i>
-              <a href="mailto:info@myexportworld.com">info@myexportworld.com</a>
+              <a href="/contact" data-email-user="info" data-email-domain="myexportworld.com" data-email-text="true">Contact Export Desk</a>
             </li>
             <li class="footer-contact-item">
               <i class="fa-solid fa-phone"></i>
@@ -1155,7 +1156,7 @@
     </a>
     <!-- Floating WhatsApp -->
     <a href="https://wa.me/917600669179?text=Hi%20MY%20EXPORT%20WORLD,%20I%20am%20interested%20in%20your%20products."
-      class="float-bubble float-whatsapp flex-center" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+      class="float-bubble float-whatsapp flex-center" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
       <i class="fa-brands fa-whatsapp"></i>
     </a>
   </div>
@@ -1166,25 +1167,15 @@
   <div class="toast-container" id="toastContainer"></div>
 
   <!-- Firebase Cloud Database SDKs -->
-  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+  <script defer src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+  <script defer src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
 
   <!-- Hidden Google Translate Element (invisible, used by API) -->
   <div id="google_translate_element" style="display:none;"></div>
-  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-  <script>
-    function googleTranslateElementInit() {
-      new google.translate.TranslateElement({
-        pageLanguage: 'en',
-        includedLanguages: 'ar,bn,zh-CN,nl,fr,de,hi,id,ja,ko,ms,pt,ru,es,sw,th,tr,ur,vi',
-        autoDisplay: false
-      }, 'google_translate_element');
-    }
-  </script>
 
   <!-- JavaScript Logics -->
-  <script src="auto-blog-engine.js"></script>
-  <script src="script.js?v=20261122-17"></script>
+  <script defer src="auto-blog-engine.js"></script>
+  <script defer src="script.js?v=20261203"></script>
 
 </body>
 
