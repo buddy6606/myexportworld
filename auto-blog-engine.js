@@ -599,6 +599,29 @@
         }
       ];
 
+      const buildInternalLinksHTML = (cfg) => {
+        const productAnchorMap = {
+          spices_macro: "/products",
+          turmeric: "/products#turmeric",
+          onion: "/products#vegetables",
+          cumin: "/products#cumin",
+          chilli: "/products#chilli",
+          psyllium: "/products#psyllium",
+          fennel_coriander: "/products#fennel"
+        };
+        const productHref = productAnchorMap[cfg.key] || "/products";
+        return `
+<div class="internal-trade-resources" style="margin-top: 24px; padding: 20px; background: #eff6ff; border: 1px solid #bfdbfe; border-left: 5px solid #1349a0; border-radius: 8px; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+  <h4 style="margin: 0 0 10px 0; font-size: 1.02rem; color: #0f172a; font-weight: 700;">Related Trade Resources &amp; Export Specifications</h4>
+  <ul style="margin: 0; padding-left: 20px; font-size: 0.92rem; color: #1e293b; line-height: 1.8;">
+    <li><strong>Commodity Catalog &amp; Grades:</strong> <a href="${productHref}" style="color: #1349a0; font-weight: 600; text-decoration: underline;">View ${cfg.commodity} Export Specifications</a></li>
+    <li><strong>Statutory Compliance &amp; Licenses:</strong> <a href="/certificates" style="color: #1349a0; font-weight: 600; text-decoration: underline;">APEDA, Spices Board, FSSAI &amp; DGFT IEC Registrations</a></li>
+    <li><strong>Wholesale Quotation Desk:</strong> <a href="/inquiry" style="color: #1349a0; font-weight: 600; text-decoration: underline;">Request FOB / CIF Container Pricing &amp; COA</a></li>
+    <li><strong>Logistics &amp; Trade Support:</strong> <a href="/contact" style="color: #1349a0; font-weight: 600; text-decoration: underline;">Connect with the Direct Sourcing Desk</a></li>
+  </ul>
+</div>`;
+      };
+
       const buildSourceAttributionHTML = (cfg) => {
         const sources = cfg.sourcesList || [];
         const listItems = sources.map(s =>
@@ -763,8 +786,8 @@ Instructions:
           }
           teaser = teaser.replace(/my\s*export\s*world\s*:?/gi, '').replace(/\bmy export world\b/gi, '').trim();
 
-          // Append verified official government source attribution box
-          const finalBodyContent = rawHtml + buildSourceAttributionHTML(config);
+          // Append verified official government source attribution box + internal trade resource links
+          const finalBodyContent = rawHtml + buildInternalLinksHTML(config) + buildSourceAttributionHTML(config);
 
           return {
             id: `gov_post_ai_${isoDate.replace(/-/g, '')}_${config.key}`,
