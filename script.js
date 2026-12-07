@@ -78,6 +78,19 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     db = firebase.firestore();
   }
+  // --- Protected Email Hydrator (Anti-Spam & Email Privacy) ---
+  document.querySelectorAll('.protected-email').forEach(el => {
+    const user = el.getAttribute('data-user');
+    const domain = el.getAttribute('data-domain');
+    if (user && domain) {
+      const addr = user + '@' + domain;
+      el.setAttribute('href', 'mailto:' + addr);
+      if (el.getAttribute('data-icon-only') !== 'true') {
+        el.textContent = addr;
+      }
+    }
+  });
+
   // --- Mobile Navigation Toggle ---
   const mobileNavToggle = document.getElementById('mobileNavToggle');
   const navMenu = document.getElementById('navMenu');
@@ -297,11 +310,23 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }
 
+    // Lazy-load Google Translate script only when needed
+    let gtScriptLoaded = false;
+    function loadGoogleTranslateScript() {
+      if (gtScriptLoaded || document.querySelector('script[src*="translate.google.com"]')) return;
+      gtScriptLoaded = true;
+      const s = document.createElement('script');
+      s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+      s.async = true;
+      document.body.appendChild(s);
+    }
+
     // Ensure cookie is synchronized on page load if saved in localStorage
     const initialLang = getCurrentLang();
     if (initialLang && initialLang !== 'en') {
       // Set cookie on all domain variants so GT picks it up on this page
       setGoogTransCookie(initialLang);
+      loadGoogleTranslateScript();
     } else if (initialLang === 'en') {
       // If English is selected, ensure all stale cookies are cleared
       clearAllGoogTransCookies();
@@ -310,6 +335,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Toggle dropdown open/close
     toggleBtn.addEventListener('click', (e) => {
       e.stopPropagation();
+      loadGoogleTranslateScript();
       selector.classList.toggle('open');
     });
 

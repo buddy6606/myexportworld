@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   
   <!-- Primary SEO Tags -->
-  <title>MY EXPORT WORLD : Premier Spices & Agricultural Commodities Exporter India</title>
-  <meta name="description" content="MY EXPORT WORLD is a premier Indian spices exporter and agricultural commodities trading house. Direct global export partner for Spices, Seasonings, Herbs, Fresh Vegetables, and Custom Contract Sourcing.">
+  <title>MY EXPORT WORLD: Indian Spices &amp; Agro Exporter</title>
+  <meta name="description" content="Premier Indian spices &amp; agro exporter. Global trade partner for turmeric, cumin, red onions, and bulk sourcing from India.">
   <meta name="keywords" content="spices exporter india, agricultural commodities supplier, bulk spices exporter india, fresh red onion exporter, indian spices company, organic turmeric finger exporter, cumin seeds exporter, psyllium husk supplier, Yash Patel, Mansi Patel, Gujarat export company">
   <link rel="canonical" href="https://www.myexportworld.com/">
 
@@ -87,15 +87,15 @@
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.myexportworld.com/">
-  <meta property="og:title" content="MY EXPORT WORLD : Premier Spices & Agricultural Commodities Exporter India">
-  <meta property="og:description" content="MY EXPORT WORLD is a premier Indian spices exporter and agricultural commodities trading house. Sourcing and exporting Spices, Seasonings, Herbs, Fresh Vegetables, and Custom Sourcing.">
+  <meta property="og:title" content="MY EXPORT WORLD: Indian Spices &amp; Agro Exporter">
+  <meta property="og:description" content="Premier Indian spices &amp; agro exporter. Global trade partner for turmeric, cumin, red onions, and bulk sourcing from India.">
   <meta property="og:image" content="https://www.myexportworld.com/images/logo.png">
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content="https://www.myexportworld.com/">
-  <meta property="twitter:title" content="MY EXPORT WORLD : Premier Spices & Agricultural Commodities Exporter India">
-  <meta property="twitter:description" content="MY EXPORT WORLD is a premier Indian spices exporter and agricultural commodities trading house. Sourcing and exporting Spices, Seasonings, Herbs, Fresh Vegetables, and Custom Sourcing.">
+  <meta property="twitter:title" content="MY EXPORT WORLD: Indian Spices &amp; Agro Exporter">
+  <meta property="twitter:description" content="Premier Indian spices &amp; agro exporter. Global trade partner for turmeric, cumin, red onions, and bulk sourcing from India.">
   <meta property="twitter:image" content="https://www.myexportworld.com/images/logo.png">
   
   <!-- Favicons and Device App Icons (Google Search Standard) -->
@@ -107,11 +107,17 @@
   <link rel="shortcut icon" href="favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 
+  <!-- Performance Preconnects -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://firestore.googleapis.com" crossorigin>
+
   <!-- CSS Stylesheets -->
-  <link rel="stylesheet" href="style.css?v=20261122-20">
+  <link rel="stylesheet" href="style.min.css?v=20261207-1">
   
-  <!-- FontAwesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- FontAwesome Icons (Non-blocking) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 </head>
 <body>
 
@@ -120,8 +126,8 @@
        ========================================================================== -->
   <header class="header" id="mainHeader">
     <div class="container">
-      <a href="index.html" class="logo-container" style="text-decoration: none; color: inherit;">
-        <img src="images/logo.png" alt="MY EXPORT WORLD Logo" title="MY EXPORT WORLD Logo" class="logo-img" width="45" height="45">
+      <a href="/" class="logo-container">
+        <img src="images/logo.webp" alt="MY EXPORT WORLD Logo" title="MY EXPORT WORLD Logo" class="logo-img" width="45" height="45">
         <div class="logo-text">
           <span class="logo-title">MY EXPORT WORLD</span>
           <span class="logo-subtitle">Your Gateway to Global Trade</span>
@@ -129,14 +135,14 @@
       </a>
       
       <!-- Desktop Navigation Menu -->
-      <nav>
+      <nav aria-label="Main Navigation">
         <ul class="nav-menu" id="navMenu">
-          <li><a class="nav-link active" href="index.html">Home</a></li>
-          <li><a class="nav-link" href="products.html">Products</a></li>
-          <li><a class="nav-link" href="certificates.html">Certificates</a></li>
-          <li><a class="nav-link" href="about.html">About Us</a></li>
-          <li><a class="nav-link" href="contact.html">Contact Us</a></li>
-          <li><a class="nav-link" href="blog.html">Blog</a></li>
+          <li><a class="nav-link active" href="/">Home</a></li>
+          <li><a class="nav-link" href="/products">Products</a></li>
+          <li><a class="nav-link" href="/certificates">Certificates</a></li>
+          <li><a class="nav-link" href="/about">About Us</a></li>
+          <li><a class="nav-link" href="/contact">Contact Us</a></li>
+          <li><a class="nav-link" href="/blog">Blog</a></li>
         </ul>
       </nav>
       
@@ -206,7 +212,7 @@
             </div>
             
             <div class="hero-showcase">
-              <img src="images/logo.png" alt="MY EXPORT WORLD Logo">
+              <img src="images/logo.webp" alt="MY EXPORT WORLD Logo" width="512" height="512" fetchpriority="high">
             </div>
           </div>
         </div>
@@ -357,15 +363,15 @@
             <!-- Card 1: Turmeric -->
             <div class="product-card reveal-on-scroll reveal-delay-1">
               <div class="product-img-wrapper">
-                <img src="images/turmeric_finger.jpg" alt="Dried Turmeric Finger" class="product-img" onerror="this.src='images/logo.png';">
+                <img src="images/turmeric_finger.webp" alt="Dried Turmeric Finger" class="product-img" width="800" height="800" loading="lazy" decoding="async" onerror="this.src='images/logo.png';">
                 <span class="product-badge">Double Polished</span>
               </div>
               <div class="product-info">
                 <span class="hs-code-tag">HS CODE: 09103020</span>
                 <h3 class="product-title">Dried Turmeric Finger</h3>
                 <p class="product-desc">Premium quality dried whole turmeric rhizomes, double polished to yield bright yellow-gold skin. Min 3.5% Curcumin.</p>
-                <div class="product-actions" style="margin-top: 1rem;">
-                  <a href="products.html#turmeric" class="btn btn-primary" style="width: 100%; text-align: center; text-decoration: none;">View Turmeric Catalog <i class="fa-solid fa-arrow-right"></i></a>
+                <div class="product-actions">
+                  <a href="/products#turmeric" class="btn btn-primary btn-full">View Turmeric Catalog <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
                 </div>
               </div>
             </div>
@@ -373,15 +379,15 @@
             <!-- Card 2: Cumin Seeds -->
             <div class="product-card reveal-on-scroll reveal-delay-2">
               <div class="product-img-wrapper">
-                <img src="images/cumin_seeds.png" alt="Cumin Seeds" class="product-img" onerror="this.src='images/logo.png';">
+                <img src="images/cumin_seeds.webp" alt="Cumin Seeds" class="product-img" width="800" height="800" loading="lazy" decoding="async" onerror="this.src='images/logo.png';">
                 <span class="product-badge">Sortex Cleaned</span>
               </div>
               <div class="product-info">
                 <span class="hs-code-tag">HS CODE: 09093120</span>
                 <h3 class="product-title">Cumin Seeds (Jeera)</h3>
                 <p class="product-desc">Machine-cleaned and Sortex-purified dry cumin seeds. High essential oil concentration and rich aroma profile.</p>
-                <div class="product-actions" style="margin-top: 1rem;">
-                  <a href="products.html#cumin" class="btn btn-primary" style="width: 100%; text-align: center; text-decoration: none;">View Cumin Catalog <i class="fa-solid fa-arrow-right"></i></a>
+                <div class="product-actions">
+                  <a href="/products#cumin" class="btn btn-primary btn-full">View Cumin Catalog <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
                 </div>
               </div>
             </div>
@@ -389,15 +395,15 @@
             <!-- Card 3: Fresh Red Onion -->
             <div class="product-card reveal-on-scroll reveal-delay-3">
               <div class="product-img-wrapper">
-                <img src="images/onion.png" alt="Fresh Red Onion" class="product-img" onerror="this.src='images/logo.png';">
+                <img src="images/onion.webp" alt="Fresh Red Onion" class="product-img" width="800" height="597" loading="lazy" decoding="async" onerror="this.src='images/logo.png';">
                 <span class="product-badge">A-Grade Export</span>
               </div>
               <div class="product-info">
                 <span class="hs-code-tag">HS CODE: 07031019</span>
                 <h3 class="product-title">Fresh Red Onion (Nashik Export Quality)</h3>
                 <p class="product-desc">Export-grade fresh Indian red onions from Nashik &amp; Mahuva regions. Graded 45-65mm / 55-75mm, packed in ventilated mesh bags for global destinations.</p>
-                <div class="product-actions" style="margin-top: 1rem;">
-                  <a href="products.html#vegetables" class="btn btn-primary" style="width: 100%; text-align: center; text-decoration: none;">View Onion Catalog <i class="fa-solid fa-arrow-right"></i></a>
+                <div class="product-actions">
+                  <a href="/products#vegetables" class="btn btn-primary btn-full">View Onion Catalog <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
                 </div>
               </div>
             </div>
@@ -856,9 +862,9 @@
             An elite multi-commodity merchant exporter and international trading house based in India. Connecting certified manufacturers and agricultural origins directly to global destinations with speed, technology, and absolute trust.
           </p>
           <div class="contact-socials">
-            <a href="https://wa.me/917600669179" class="social-circle-btn flex-center" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a>
-            <a href="mailto:info@myexportworld.com" class="social-circle-btn flex-center"><i class="fa-regular fa-envelope"></i></a>
-            <a href="#" class="social-circle-btn flex-center"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://wa.me/917600669179" class="social-circle-btn flex-center" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+            <a href="/contact" class="social-circle-btn flex-center protected-email" data-user="info" data-domain="myexportworld.com" data-icon-only="true" aria-label="Email MY EXPORT WORLD"><i class="fa-regular fa-envelope" aria-hidden="true"></i></a>
+            <a href="/contact" class="social-circle-btn flex-center" aria-label="Connect with Direct Sourcing Desk"><i class="fa-solid fa-handshake" aria-hidden="true"></i></a>
           </div>
         </div>
         
@@ -866,13 +872,13 @@
         <div class="footer-links-col">
           <h5>Core Links</h5>
           <ul class="footer-links">
-            <li><a href="index.html" class="footer-link-item">Home Page</a></li>
-            <li><a href="products.html" class="footer-link-item">Commodity Catalog</a></li>
-            <li><a href="certificates.html" class="footer-link-item">Certificates &amp; Licenses</a></li>
-            <li><a href="about.html" class="footer-link-item">Founding Partners</a></li>
-            <li><a href="contact.html" class="footer-link-item">Direct Sourcing Desk</a></li>
-            <li><a href="blog.html" class="footer-link-item">Daily Export Insights</a></li>
-            <li><a href="inquiry.html" class="footer-link-item">Secure Quote Form</a></li>
+            <li><a href="/" class="footer-link-item">Home Page</a></li>
+            <li><a href="/products" class="footer-link-item">Commodity Catalog</a></li>
+            <li><a href="/certificates" class="footer-link-item">Certificates &amp; Licenses</a></li>
+            <li><a href="/about" class="footer-link-item">Founding Partners</a></li>
+            <li><a href="/contact" class="footer-link-item">Direct Sourcing Desk</a></li>
+            <li><a href="/blog" class="footer-link-item">Daily Export Insights</a></li>
+            <li><a href="/inquiry" class="footer-link-item">Secure Quote Form</a></li>
           </ul>
         </div>
         
@@ -881,15 +887,15 @@
           <h5>Direct Contact</h5>
           <ul class="footer-contact-list">
             <li class="footer-contact-item">
-              <i class="fa-solid fa-location-dot"></i>
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
               <span>129/2, Sector 6B, Gandhinagar, 382006, Gujarat, India</span>
             </li>
             <li class="footer-contact-item">
-              <i class="fa-solid fa-envelope"></i>
-              <a href="mailto:info@myexportworld.com">info@myexportworld.com</a>
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              <a href="/contact" class="protected-email" data-user="info" data-domain="myexportworld.com">Direct Email Desk</a>
             </li>
             <li class="footer-contact-item">
-              <i class="fa-solid fa-phone"></i>
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
               <div>
                 <a href="tel:+917600669179">+91 76006 69179</a><br>
                 <a href="tel:+919974873395">+91 99748 73395</a>
@@ -927,26 +933,27 @@
   <!-- Floating Toast Messages Container -->
   <div class="toast-container" id="toastContainer"></div>
 
-  <!-- Firebase Cloud Database SDKs -->
-  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+  <!-- Firebase Cloud Database SDKs (Deferred for fast FCP/LCP) -->
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js" defer></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js" defer></script>
   
-  <!-- Hidden Google Translate Element (invisible, used by API) -->
+  <!-- Hidden Google Translate Element (Lazy-loaded on demand) -->
   <div id="google_translate_element" style="display:none;"></div>
-  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
   <script>
     function googleTranslateElementInit() {
-      new google.translate.TranslateElement({
-        pageLanguage: 'en',
-        includedLanguages: 'ar,bn,zh-CN,nl,fr,de,hi,id,ja,ko,ms,pt,ru,es,sw,th,tr,ur,vi',
-        autoDisplay: false
-      }, 'google_translate_element');
+      if (typeof google !== 'undefined' && google.translate) {
+        new google.translate.TranslateElement({
+          pageLanguage: 'en',
+          includedLanguages: 'ar,bn,zh-CN,nl,fr,de,hi,id,ja,ko,ms,pt,ru,es,sw,th,tr,ur,vi',
+          autoDisplay: false
+        }, 'google_translate_element');
+      }
     }
   </script>
 
-  <!-- JavaScript Logics -->
-  <script src="auto-blog-engine.js"></script>
-  <script src="script.js?v=20261122-17"></script>
+  <!-- JavaScript Logics (Deferred & Minified) -->
+  <script src="auto-blog-engine.min.js?v=20261207-1" defer></script>
+  <script src="script.min.js?v=20261207-1" defer></script>
   
 </body>
 </html>
